@@ -11,7 +11,7 @@
     { "word": "SPORTING",     "circlePositions": [1,8],    "difficulty": 3, "clue": "Fair" },
     { "word": "NON-SPORTING", "circlePositions": [2,5,6],  "difficulty": 2, "clue": "Opposite of #2" },
     { "word": "HERDING",      "circlePositions": [1,4],    "difficulty": 2, "clue": "Useful instinct for ranchers" },
-    { "word": "TERRIER",      "circlePositions": [3],      "difficulty": 1, "clue": "Toto in \"The Wizard of Oz\", eg." },
+    { "word": "TERRIER",      "circlePositions": [3],      "difficulty": 1, "clue": "Toto in \"The Wizard of Oz\", e.g." },
     { "word": "HOUND",        "circlePositions": [2,3],    "difficulty": 1, "clue": "A fox's unusual friend in a Disney movie" },
     { "word": "WORKING",      "circlePositions": [1,7],    "difficulty": 3, "clue": "Like Melanie Griffith's character in a 1988 movie" }
   ]
